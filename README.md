@@ -33,6 +33,12 @@ Future modes are documented as future modes. This repo does not present a roadma
 
 ## Quick start
 
+The Windows installer requires Python 3.10 and the `py` launcher. It creates a
+local virtual environment and installs the app and training dependencies. By
+default it also checks that PyTorch can see a CUDA GPU; suitable NVIDIA drivers,
+a compatible GPU, and sufficient storage and memory are needed for that path.
+Actual model fit depends on the selected model and training settings.
+
 ~~~powershell
 .\scripts\install_retrain.ps1
 .\scripts\start_retrain.ps1
